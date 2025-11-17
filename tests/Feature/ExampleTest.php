@@ -11,3 +11,4 @@ test('route ini bekerja', function(){
 
     $response->assertStatus(200);
 });
+
